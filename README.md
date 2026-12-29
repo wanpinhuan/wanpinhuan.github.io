@@ -4,7 +4,7 @@
 
 - [Demo页面](https://music.meekdai.com/)
 
-!Gmemp](img/demo.jpg)
+!Gmemp](/img/demo.jpg)
 
 ### 文件说明
 1. `docs`文件夹为页面展示html/js/css，`memp.json`文件为歌曲列表。
