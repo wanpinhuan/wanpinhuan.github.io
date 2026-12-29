@@ -1,0 +1,15 @@
+footer:
+  custom_text:
+    # Change this date to the day the website first went online.
+    - |
+      <span id="site-runtime" data-start="2026-12-23">本站已运行 0 天</span>
+      <script>
+      (function () {
+        var element = document.getElementById("site-runtime");
+        var start = new Date(element.dataset.start + "T00:00:00+08:00");
+        var days = Math.floor((Date.now() - start.getTime()) / 86400000);
+        element.textContent = days >= 0
+          ? "本站已运行 " + days + " 天"
+          : "本站运行日期尚未到达";
+      })();
+      </script>
